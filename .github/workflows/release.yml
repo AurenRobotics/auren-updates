@@ -1,0 +1,64 @@
+name: Build and publish Auren
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/release.yml'
+      - 'Auren-release-source-3.9.10.zip'
+permissions:
+  contents: write
+concurrency:
+  group: auren-release
+  cancel-in-progress: false
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: auren-3.9.10-app-0.7.3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: arduino/setup-arduino-cli@v2
+      - name: Install official ESP32 core and libraries
+        run: |
+          arduino-cli config init
+          arduino-cli config add board_manager.additional_urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
+          arduino-cli core update-index
+          arduino-cli core install esp32:esp32@3.3.12
+          arduino-cli lib install U8g2 ArduinoJson
+      - name: Prepare exact source and compile ESP32-C3 application
+        run: |
+          mkdir -p firmware build
+          unzip -q Auren-release-source-3.9.10.zip -d firmware
+          printf '%s\n' "-I\"$PWD/firmware/Auren_3_9_10/src/NimBLE\"" '-DCONFIG_BT_NIMBLE_ROLE_CENTRAL=0' '-DCONFIG_BT_NIMBLE_ROLE_OBSERVER=0' '-DCONFIG_BT_NIMBLE_MAX_CONNECTIONS=1' > firmware/Auren_3_9_10/build_opt.h
+          arduino-cli compile --fqbn esp32:esp32:esp32c3:CDCOnBoot=cdc,PartitionScheme=min_spiffs --jobs 2 --output-dir build firmware/Auren_3_9_10
+      - name: Verify release assets and create channel
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,pathlib,shutil
+          def digest(p): return hashlib.sha256(p.read_bytes()).hexdigest()
+          apk=pathlib.Path('Auren-0.7.3.apk')
+          assert digest(apk)=='518eae17d53caba1561cea0e49651b76f3bfa0625482a688c8fe92e4c2931ff4'
+          fw=pathlib.Path('build/Auren_3_9_10.ino.bin')
+          data=fw.read_bytes()
+          assert 24<=len(data)<=1966080 and data[0]==0xe9 and data[12:14]==bytes([5,0])
+          shutil.copy2(fw,'Auren-3.9.10.bin')
+          base='https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.10-app-0.7.3/'
+          channel={'schema':2,'model':'Auren','channel':'preview','android':{'package':'dev.deskauren.companion','version':'0.7.3','version_code':14,'min_sdk':26,'url':base+apk.name,'size':apk.stat().st_size,'sha256':digest(apk)},'firmware':{'board':'esp32c3','version':'3.9.10','min_protocol':1,'min_app_code':14,'url':base+'Auren-3.9.10.bin','size':len(data),'sha256':digest(fw),'notes':'Focus Flow shortcuts, Flip Clock, Dino Run, phone-first sync, idle power saving and Wi-Fi self-updates. Initial test release; physical-device validation is still required.'}}
+          pathlib.Path('channel.json').write_text(json.dumps(channel,indent=2)+'\n')
+          PY
+      - name: Publish only after compilation and verification succeed
+        run: |
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" Auren-0.7.3.apk Auren-3.9.10.bin Auren-release-source-3.9.10.zip --clobber
+          else
+            gh release create "$TAG" Auren-0.7.3.apk Auren-3.9.10.bin Auren-release-source-3.9.10.zip --prerelease --title 'Auren 3.9.10 + app 0.7.3 — test release' --notes 'New matching app and ESP32-C3 firmware. Build and checksums verified by GitHub Actions. Physical-device testing is still required. Keep Auren powered during updates.'
+          fi
+          git config user.name 'Auren release builder'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add channel.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish matching Auren app and firmware channel'
+            git push origin HEAD:main
+          fi
