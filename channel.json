@@ -1,0 +1,24 @@
+{
+  "schema": 2,
+  "model": "Auren",
+  "channel": "preview",
+  "android": {
+    "package": "dev.deskauren.companion",
+    "version": "0.7.3",
+    "version_code": 14,
+    "min_sdk": 26,
+    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.10-app-0.7.3/Auren-0.7.3.apk",
+    "size": 221792,
+    "sha256": "518eae17d53caba1561cea0e49651b76f3bfa0625482a688c8fe92e4c2931ff4"
+  },
+  "firmware": {
+    "board": "esp32c3",
+    "version": "3.9.10",
+    "min_protocol": 1,
+    "min_app_code": 14,
+    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.10-app-0.7.3/Auren-3.9.10.bin",
+    "size": 1914640,
+    "sha256": "6cd29189a90cfed28e9e5c26c9a67d7045ca999cbf945972c17e0e36f95b43b8",
+    "notes": "Focus Flow shortcuts, Flip Clock, Dino Run, phone-first sync, idle power saving and Wi-Fi self-updates. Initial test release; physical-device validation is still required."
+  }
+}
