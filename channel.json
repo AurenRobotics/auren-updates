@@ -4,21 +4,21 @@
   "channel": "preview",
   "android": {
     "package": "dev.deskauren.companion",
-    "version": "0.7.3",
-    "version_code": 14,
+    "version": "0.7.4",
+    "version_code": 15,
     "min_sdk": 26,
-    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.10-app-0.7.3/Auren-0.7.3.apk",
+    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.11-app-0.7.4/Auren-0.7.4.apk",
     "size": 221792,
-    "sha256": "518eae17d53caba1561cea0e49651b76f3bfa0625482a688c8fe92e4c2931ff4"
+    "sha256": "c8912f78d09c23850221aa0b5113acee696a6a956cce47bdd9d85a503aff30c9"
   },
   "firmware": {
     "board": "esp32c3",
-    "version": "3.9.10",
+    "version": "3.9.11",
     "min_protocol": 1,
-    "min_app_code": 14,
-    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.10-app-0.7.3/Auren-3.9.10.bin",
-    "size": 1914640,
-    "sha256": "6cd29189a90cfed28e9e5c26c9a67d7045ca999cbf945972c17e0e36f95b43b8",
-    "notes": "Focus Flow shortcuts, Flip Clock, Dino Run, phone-first sync, idle power saving and Wi-Fi self-updates. Initial test release; physical-device validation is still required."
+    "min_app_code": 15,
+    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.11-app-0.7.4/Auren-3.9.11.bin",
+    "size": 1917776,
+    "sha256": "2b79e8024f2f6588ef45c0dff8837572ee9d9b7d5cc7bb372a29fd246746db74",
+    "notes": "Fixed AOD positioning, faster verified live preview, explicit firmware installation, comfortable-grip tilt gestures and saved-Wi-Fi recovery. Hardware soak testing remains required."
   }
 }
