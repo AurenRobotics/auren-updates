@@ -4,21 +4,21 @@
   "channel": "preview",
   "android": {
     "package": "dev.deskauren.companion",
-    "version": "0.7.4",
-    "version_code": 15,
+    "version": "0.7.5",
+    "version_code": 16,
     "min_sdk": 26,
-    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.11-app-0.7.4/Auren-0.7.4.apk",
+    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.11-app-0.7.5/Auren-0.7.5.apk",
     "size": 221792,
-    "sha256": "c8912f78d09c23850221aa0b5113acee696a6a956cce47bdd9d85a503aff30c9"
+    "sha256": "f27e2fe6348d6cac64030f62b0398baf02669f34a116503a4c5b59d4a765fcfb"
   },
   "firmware": {
     "board": "esp32c3",
     "version": "3.9.11",
     "min_protocol": 1,
-    "min_app_code": 15,
-    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.11-app-0.7.4/Auren-3.9.11.bin",
+    "min_app_code": 16,
+    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.11-app-0.7.5/Auren-3.9.11.bin",
     "size": 1917776,
     "sha256": "2b79e8024f2f6588ef45c0dff8837572ee9d9b7d5cc7bb372a29fd246746db74",
-    "notes": "Fixed AOD positioning, faster verified live preview, explicit firmware installation, comfortable-grip tilt gestures and saved-Wi-Fi recovery. Hardware soak testing remains required."
+    "notes": "Fixed AOD placement, faster verified preview, explicit updates, comfortable-grip tilt gestures, saved Wi-Fi recovery and safe update-session cleanup when the app closes."
   }
 }
