@@ -4,21 +4,21 @@
   "channel": "preview",
   "android": {
     "package": "dev.deskauren.companion",
-    "version": "0.7.5",
-    "version_code": 16,
+    "version": "0.7.6",
+    "version_code": 17,
     "min_sdk": 26,
-    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.11-app-0.7.5/Auren-0.7.5.apk",
-    "size": 221792,
-    "sha256": "f27e2fe6348d6cac64030f62b0398baf02669f34a116503a4c5b59d4a765fcfb"
+    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.12-app-0.7.6/Auren-0.7.6.apk",
+    "size": 225888,
+    "sha256": "7e5869537970a4994a991f5325088822be6143d4f5d9284034de0bfc47091dea"
   },
   "firmware": {
     "board": "esp32c3",
-    "version": "3.9.11",
+    "version": "3.9.12",
     "min_protocol": 1,
-    "min_app_code": 16,
-    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.11-app-0.7.5/Auren-3.9.11.bin",
-    "size": 1917776,
-    "sha256": "2b79e8024f2f6588ef45c0dff8837572ee9d9b7d5cc7bb372a29fd246746db74",
-    "notes": "Fixed AOD placement, faster verified preview, explicit updates, comfortable-grip tilt gestures, saved Wi-Fi recovery and safe update-session cleanup when the app closes."
+    "min_app_code": 17,
+    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.12-app-0.7.6/Auren-3.9.12.bin",
+    "size": 1917792,
+    "sha256": "dc1c0d6d71d778d3cb8ed7784ce1f8618bee869386ea7a968bce12ea0398cfc0",
+    "notes": "Fast double-tap navigation without stray scrolling, remembered menu position, legacy OTA preparation recovery and Wi-Fi-bound OTA transport; includes display, live-preview, grip-neutral tilt and saved-Wi-Fi fixes. Hardware soak testing remains required."
   }
 }
