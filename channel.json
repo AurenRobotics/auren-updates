@@ -4,21 +4,21 @@
   "channel": "preview",
   "android": {
     "package": "dev.deskauren.companion",
-    "version": "0.7.6",
-    "version_code": 17,
+    "version": "0.7.7",
+    "version_code": 18,
     "min_sdk": 26,
-    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.12-app-0.7.6/Auren-0.7.6.apk",
+    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.13-app-0.7.7/Auren-0.7.7.apk",
     "size": 225888,
-    "sha256": "7e5869537970a4994a991f5325088822be6143d4f5d9284034de0bfc47091dea"
+    "sha256": "450a5d2c139bd5ab3424541ac4d93b36a34dd6cbd78ca8c8ea818c96ec7a195f"
   },
   "firmware": {
     "board": "esp32c3",
-    "version": "3.9.12",
+    "version": "3.9.13",
     "min_protocol": 1,
-    "min_app_code": 17,
-    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.12-app-0.7.6/Auren-3.9.12.bin",
-    "size": 1917792,
-    "sha256": "dc1c0d6d71d778d3cb8ed7784ce1f8618bee869386ea7a968bce12ea0398cfc0",
-    "notes": "Fast double-tap navigation without stray scrolling, remembered menu position, legacy OTA preparation recovery and Wi-Fi-bound OTA transport; includes display, live-preview, grip-neutral tilt and saved-Wi-Fi fixes. Hardware soak testing remains required."
+    "min_app_code": 18,
+    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.13-app-0.7.7/Auren-3.9.13.bin",
+    "size": 1916336,
+    "sha256": "1e629faa3ed66fa0cf3705e35929db1a61234d35c0a79f6a3080295231a73c6e",
+    "notes": "Easier one-second motion calibration with normal hand tremor tolerance, faster deliberate tilt navigation and menu animation, simplified settings, automatic pairing PIN display, and Marble Tank removed. Physical-device testing remains required."
   }
 }
