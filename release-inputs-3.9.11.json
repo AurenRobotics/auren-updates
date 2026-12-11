@@ -1,9 +1,12 @@
 {
-  "apk": "Auren-0.7.4.apk",
-  "apk_sha256": "c8912f78d09c23850221aa0b5113acee696a6a956cce47bdd9d85a503aff30c9",
+  "apk": "Auren-0.7.5.apk",
+  "apk_sha256": "f27e2fe6348d6cac64030f62b0398baf02669f34a116503a4c5b59d4a765fcfb",
   "apk_size": 221792,
-  "app_version": "0.7.4",
-  "app_code": 15,
+  "app_version": "0.7.5",
+  "app_code": 16,
   "firmware_version": "3.9.11",
-  "source_sha256": "0a5a34d9053b9157959817d88e5ea6c0ed93823cf66d8b432389f35f2f4cfdc0"
+  "source_sha256": "b89e55c95e672a836cce2a38b366eb754b7d36da1bea3b71e904bca40bc39805",
+  "firmware_sha256": "2b79e8024f2f6588ef45c0dff8837572ee9d9b7d5cc7bb372a29fd246746db74",
+  "firmware_url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.11-app-0.7.4/Auren-3.9.11.bin",
+  "firmware_compile_run": "https://github.com/AurenRobotics/auren-updates/actions/runs/48812007964"
 }
