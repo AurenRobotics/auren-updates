@@ -4,21 +4,21 @@
   "channel": "preview",
   "android": {
     "package": "dev.deskauren.companion",
-    "version": "0.7.7",
-    "version_code": 18,
+    "version": "0.7.8",
+    "version_code": 19,
     "min_sdk": 26,
-    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.13-app-0.7.7/Auren-0.7.7.apk",
-    "size": 225888,
-    "sha256": "450a5d2c139bd5ab3424541ac4d93b36a34dd6cbd78ca8c8ea818c96ec7a195f"
+    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.15-app-0.7.8/Auren-0.7.8.apk",
+    "size": 229984,
+    "sha256": "c8ded265d1acb62d180aeac6d095f5ac7055f0287ba37ba45afaf47ad100c9fc"
   },
   "firmware": {
     "board": "esp32c3",
-    "version": "3.9.13",
+    "version": "3.9.15",
     "min_protocol": 1,
-    "min_app_code": 18,
-    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.13-app-0.7.7/Auren-3.9.13.bin",
-    "size": 1916336,
-    "sha256": "1e629faa3ed66fa0cf3705e35929db1a61234d35c0a79f6a3080295231a73c6e",
-    "notes": "Easier one-second motion calibration with normal hand tremor tolerance, faster deliberate tilt navigation and menu animation, simplified settings, automatic pairing PIN display, and Marble Tank removed. Physical-device testing remains required."
+    "min_app_code": 19,
+    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.15-app-0.7.8/Auren-3.9.15.bin",
+    "size": 1882384,
+    "sha256": "df03c26482da27cfcaaa7d609cc95f760be85cd77da4e9518e0b339278a57896",
+    "notes": "Smaller firmware, phone-first weather and time, standalone browser updates, battery estimate, new clocks, stronger shake reaction, and improved tilt and home Wi-Fi OTA. Device tests pending."
   }
 }
