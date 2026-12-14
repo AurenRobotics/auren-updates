@@ -4,21 +4,21 @@
   "channel": "preview",
   "android": {
     "package": "dev.deskauren.companion",
-    "version": "0.7.8",
-    "version_code": 19,
+    "version": "0.7.10",
+    "version_code": 21,
     "min_sdk": 26,
-    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.15-app-0.7.8/Auren-0.7.8.apk",
-    "size": 229984,
-    "sha256": "c8ded265d1acb62d180aeac6d095f5ac7055f0287ba37ba45afaf47ad100c9fc"
+    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.17-app-0.7.10/Auren-0.7.10.apk",
+    "size": 234080,
+    "sha256": "ebf8c3836e7e3c9a2175e08ff74f631dfe59506b61b796bef3888c22c3e3f366"
   },
   "firmware": {
     "board": "esp32c3",
-    "version": "3.9.15",
+    "version": "3.9.17",
     "min_protocol": 1,
-    "min_app_code": 19,
-    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.15-app-0.7.8/Auren-3.9.15.bin",
-    "size": 1882384,
-    "sha256": "df03c26482da27cfcaaa7d609cc95f760be85cd77da4e9518e0b339278a57896",
-    "notes": "Smaller firmware, phone-first weather and time, standalone browser updates, battery estimate, new clocks, stronger shake reaction, and improved tilt and home Wi-Fi OTA. Device tests pending."
+    "min_app_code": 21,
+    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.17-app-0.7.10/Auren-3.9.17.bin",
+    "size": 1878928,
+    "sha256": "0a62251b61410736798d4d9d9598e659b01ef996013d75950e57a288330cefe9",
+    "notes": "Always-on display fixes, new faces and stronger shake response, 12 selectable alert tones by app and priority contact, and background update checks. Battery estimates and weather expressions removed. Physical testing pending."
   }
 }
