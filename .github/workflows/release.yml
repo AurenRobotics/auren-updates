@@ -12,25 +12,25 @@ jobs:
     timeout-minutes: 40
     env:
       GH_TOKEN: ${{ github.token }}
-      TAG: auren-3.9.15-app-0.7.8
+      TAG: auren-3.9.17-app-0.7.10
     steps:
       - uses: actions/checkout@v4
       - name: Verify exact inputs and run motion and framebuffer regressions
         run: |
           python3 - <<'PY'
           import hashlib,json,pathlib
-          p=json.loads(pathlib.Path('release-inputs-3.9.15.json').read_text())
-          for name,key in [('Auren-0.7.8.apk','apk_sha256'),('Auren-release-source-3.9.15.zip','source_sha256')]:
+          p=json.loads(pathlib.Path('release-inputs-3.9.17.json').read_text())
+          for name,key in [('Auren-0.7.10.apk','apk_sha256'),('Auren-release-source-3.9.17.zip','source_sha256')]:
               assert hashlib.sha256(pathlib.Path(name).read_bytes()).hexdigest()==p[key]
-          assert p['app_code']==19 and p['firmware_version']=='3.9.15'
+          assert p['app_code']==21 and p['firmware_version']=='3.9.17'
           PY
           mkdir -p firmware build
-          unzip -q Auren-release-source-3.9.15.zip -d firmware
-          g++ -std=c++11 -Wall -Wextra -Werror -I firmware/Auren_3_9_15 firmware/checks/test_motion.cpp -o build/motion-check
+          unzip -q Auren-release-source-3.9.17.zip -d firmware
+          g++ -std=c++11 -Wall -Wextra -Werror -I firmware/Auren_3_9_17 firmware/checks/test_motion.cpp -o build/motion-check
           build/motion-check
-          g++ -std=c++11 -Wall -Wextra -Werror -I firmware/Auren_3_9_15 firmware/checks/test_touch.cpp -o build/touch-check
+          g++ -std=c++11 -Wall -Wextra -Werror -I firmware/Auren_3_9_17 firmware/checks/test_touch.cpp -o build/touch-check
           build/touch-check
-          g++ -std=c++11 -Wall -Wextra -Werror -I firmware/Auren_3_9_15 firmware/checks/test_calibration_menu.cpp -o build/calibration-menu-check
+          g++ -std=c++11 -Wall -Wextra -Werror -I firmware/Auren_3_9_17 firmware/checks/test_calibration_menu.cpp -o build/calibration-menu-check
           build/calibration-menu-check
           mkdir -p build/java
           javac -encoding UTF-8 -d build/java firmware/checks/java/*.java
@@ -46,35 +46,35 @@ jobs:
           arduino-cli lib install U8g2 ArduinoJson
       - name: Compile exact ESP32-C3 application
         run: |
-          printf '%s\n' "-I\"$PWD/firmware/Auren_3_9_15/src/NimBLE\"" '-DCONFIG_BT_NIMBLE_ROLE_CENTRAL=0' '-DCONFIG_BT_NIMBLE_ROLE_OBSERVER=0' '-DCONFIG_BT_NIMBLE_MAX_CONNECTIONS=1' > firmware/Auren_3_9_15/build_opt.h
-          arduino-cli compile --fqbn esp32:esp32:esp32c3:CDCOnBoot=cdc,PartitionScheme=min_spiffs --jobs 2 --output-dir build firmware/Auren_3_9_15
+          printf '%s\n' "-I\"$PWD/firmware/Auren_3_9_17/src/NimBLE\"" '-DCONFIG_BT_NIMBLE_ROLE_CENTRAL=0' '-DCONFIG_BT_NIMBLE_ROLE_OBSERVER=0' '-DCONFIG_BT_NIMBLE_MAX_CONNECTIONS=1' > firmware/Auren_3_9_17/build_opt.h
+          arduino-cli compile --fqbn esp32:esp32:esp32c3:CDCOnBoot=cdc,PartitionScheme=min_spiffs --jobs 2 --output-dir build firmware/Auren_3_9_17
       - name: Verify application and prepare matching update channel
         run: |
           python3 - <<'PY'
           import hashlib,json,pathlib,shutil
           def digest(p): return hashlib.sha256(p.read_bytes()).hexdigest()
-          apk=pathlib.Path('Auren-0.7.8.apk')
-          expected=json.loads(pathlib.Path('release-inputs-3.9.15.json').read_text())
+          apk=pathlib.Path('Auren-0.7.10.apk')
+          expected=json.loads(pathlib.Path('release-inputs-3.9.17.json').read_text())
           assert digest(apk)==expected['apk_sha256']
-          fw=pathlib.Path('build/Auren_3_9_15.ino.bin');data=fw.read_bytes()
+          fw=pathlib.Path('build/Auren_3_9_17.ino.bin');data=fw.read_bytes()
           assert 24<=len(data)<=1966080 and data[0]==0xe9 and data[12:14]==bytes([5,0])
-          shutil.copy2(fw,'Auren-3.9.15.bin')
-          base='https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.15-app-0.7.8/'
-          notes='Smaller firmware, phone-first weather and time, standalone browser updates, battery estimate, new clocks, stronger shake reaction, and improved tilt and home Wi-Fi OTA. Device tests pending.'
-          channel={'schema':2,'model':'Auren','channel':'preview','android':{'package':'dev.deskauren.companion','version':'0.7.8','version_code':19,'min_sdk':26,'url':base+apk.name,'size':apk.stat().st_size,'sha256':digest(apk)},'firmware':{'board':'esp32c3','version':'3.9.15','min_protocol':1,'min_app_code':19,'url':base+'Auren-3.9.15.bin','size':len(data),'sha256':digest(fw),'notes':notes}}
+          shutil.copy2(fw,'Auren-3.9.17.bin')
+          base='https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.17-app-0.7.10/'
+          notes='Always-on display fixes, new faces and stronger shake response, 12 selectable alert tones by app and priority contact, and background update checks. Battery estimates and weather expressions removed. Physical testing pending.'
+          channel={'schema':2,'model':'Auren','channel':'preview','android':{'package':'dev.deskauren.companion','version':'0.7.10','version_code':21,'min_sdk':26,'url':base+apk.name,'size':apk.stat().st_size,'sha256':digest(apk)},'firmware':{'board':'esp32c3','version':'3.9.17','min_protocol':1,'min_app_code':21,'url':base+'Auren-3.9.17.bin','size':len(data),'sha256':digest(fw),'notes':notes}}
           pathlib.Path('channel.json').write_text(json.dumps(channel,indent=2)+'\n')
           PY
       - name: Publish after all regression and compilation checks pass
         run: |
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" Auren-0.7.8.apk Auren-3.9.15.bin Auren-release-source-3.9.15.zip --clobber
+            gh release upload "$TAG" Auren-0.7.10.apk Auren-3.9.17.bin Auren-release-source-3.9.17.zip --clobber
           else
-            gh release create "$TAG" Auren-0.7.8.apk Auren-3.9.15.bin Auren-release-source-3.9.15.zip --prerelease --title 'Auren 3.9.15 + app 0.7.8' --notes 'Phone-first connectivity, web controls, battery estimate, weather expressions, smoother clocks, tilt and OTA improvements. Signed APK, firmware build and regression checks verified. Physical-device connection and rendering tests are still required. Keep Auren powered during updates.'
+            gh release create "$TAG" Auren-0.7.10.apk Auren-3.9.17.bin Auren-release-source-3.9.17.zip --prerelease --title 'Auren 3.9.17 + app 0.7.10' --notes 'Always-on display fixes, new faces and stronger shake response, 12 selectable alert tones by app and priority contact, and background update checks. Battery estimates and weather expressions removed. Physical testing pending. Install the app first.'
           fi
           git config user.name 'Auren release builder'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add channel.json
           if ! git diff --cached --quiet; then
-            git commit -m 'Publish Auren 3.9.15 and app 0.7.8 update channel'
+            git commit -m 'Publish Auren 3.9.17 and app 0.7.10 update channel'
             git push origin HEAD:main
           fi
