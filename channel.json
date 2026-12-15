@@ -13,12 +13,12 @@
   },
   "firmware": {
     "board": "esp32c3",
-    "version": "3.9.20",
+    "version": "3.9.21",
     "min_protocol": 1,
     "min_app_code": 26,
-    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.20-app-0.7.13/Auren-3.9.20.bin",
-    "size": 1890080,
-    "sha256": "77ea03e276dc92fa2bbcbc9b24d9e99ead4f6e089bf47a2fa5748d6389bb56a1",
-    "notes": "AOD tap returns to the face. Double tap opens the main menu. Experimental iPhone notification and call previews via Bluetooth. Android is the default. Hardware testing pending."
+    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.21-app-0.7.13/Auren-3.9.21.bin",
+    "size": 1891104,
+    "sha256": "71388caa4fde7f10e2a003755ecdf9fd6251d1193be2e48c6d57f77d01a91d4a",
+    "notes": "Smooth main menu entrance and no hold bar on home screens. iPhone mode now uses saved Wi-Fi for weather and time while Bluetooth stays connected. Android 0.7.13 is unchanged. iPhone chat alerts remain experimental and may not appear. Hardware testing pending."
   }
 }
