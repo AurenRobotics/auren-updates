@@ -4,12 +4,12 @@
   "channel": "preview",
   "android": {
     "package": "dev.deskauren.companion",
-    "version": "0.7.13",
-    "version_code": 26,
+    "version": "0.7.14",
+    "version_code": 27,
     "min_sdk": 26,
-    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.20-app-0.7.13/Auren-0.7.13.apk",
+    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.21-app-0.7.14/Auren-0.7.14.apk",
     "size": 234080,
-    "sha256": "df37f0c98dab52f552d1f4fa12eb0bf59726e2145ef3c5c257f5b327e8f9e244"
+    "sha256": "aa147da116ecb3e1839d95d9bf04c9abed447c2625fb3741af2ef36ade9de638"
   },
   "firmware": {
     "board": "esp32c3",
