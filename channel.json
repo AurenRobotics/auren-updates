@@ -4,21 +4,21 @@
   "channel": "preview",
   "android": {
     "package": "dev.deskauren.companion",
-    "version": "0.7.11",
-    "version_code": 22,
+    "version": "0.7.13",
+    "version_code": 26,
     "min_sdk": 26,
-    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.17-app-0.7.11/Auren-0.7.11.apk",
+    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.20-app-0.7.13/Auren-0.7.13.apk",
     "size": 234080,
-    "sha256": "0390ef100a79edb27121747c8a437b1c1b982de0388edc0c4802fbaa1408f4b4"
+    "sha256": "df37f0c98dab52f552d1f4fa12eb0bf59726e2145ef3c5c257f5b327e8f9e244"
   },
   "firmware": {
     "board": "esp32c3",
-    "version": "3.9.17",
+    "version": "3.9.20",
     "min_protocol": 1,
-    "min_app_code": 21,
-    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.17-app-0.7.10/Auren-3.9.17.bin",
-    "size": 1878928,
-    "sha256": "0a62251b61410736798d4d9d9598e659b01ef996013d75950e57a288330cefe9",
-    "notes": "Always-on display fixes, new faces and stronger shake response, 12 selectable alert tones by app and priority contact, and background update checks. Battery estimates and weather expressions removed. Physical testing pending."
+    "min_app_code": 26,
+    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.20-app-0.7.13/Auren-3.9.20.bin",
+    "size": 1890080,
+    "sha256": "77ea03e276dc92fa2bbcbc9b24d9e99ead4f6e089bf47a2fa5748d6389bb56a1",
+    "notes": "AOD tap returns to the face. Double tap opens the main menu. Experimental iPhone notification and call previews via Bluetooth. Android is the default. Hardware testing pending."
   }
 }
