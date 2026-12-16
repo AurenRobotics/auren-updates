@@ -4,21 +4,23 @@
   "channel": "preview",
   "android": {
     "package": "dev.deskauren.companion",
-    "version": "0.7.14",
-    "version_code": 27,
+    "version": "0.7.15",
+    "version_code": 28,
     "min_sdk": 26,
-    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.21-app-0.7.14/Auren-0.7.14.apk",
-    "size": 234080,
-    "sha256": "aa147da116ecb3e1839d95d9bf04c9abed447c2625fb3741af2ef36ade9de638"
+    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.22-app-0.7.15/Auren-0.7.15.apk",
+    "size": 238176,
+    "sha256": "8d1d8ca04a8c578ad9d4be25061bc1cfc280ba5d23838243d0849c3c94720f37"
   },
   "firmware": {
     "board": "esp32c3",
-    "version": "3.9.21",
+    "version": "3.9.22",
     "min_protocol": 1,
     "min_app_code": 26,
-    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.21-app-0.7.13/Auren-3.9.21.bin",
-    "size": 1891104,
-    "sha256": "71388caa4fde7f10e2a003755ecdf9fd6251d1193be2e48c6d57f77d01a91d4a",
-    "notes": "Smooth main menu entrance and no hold bar on home screens. iPhone mode now uses saved Wi-Fi for weather and time while Bluetooth stays connected. Android 0.7.13 is unchanged. iPhone chat alerts remain experimental and may not appear. Hardware testing pending."
-  }
+    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.22-app-0.7.15/Auren-3.9.22.bin",
+    "size": 1893856,
+    "sha256": "bd5e9a63b1d32594ab82265cdc031d00174a79b5c48e71a2cd1e597024868173",
+    "notes": "Daily alarm in Focus on the web portal and Android 0.7.15. Choose a time, sound and vibration pattern. Tap Auren to dismiss. Sync the clock after power-up. Hardware testing pending. For existing Auren and Pro devices.",
+    "edition": "pro"
+  },
+  "edition": "pro"
 }
