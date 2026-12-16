@@ -4,22 +4,22 @@
   "channel": "preview",
   "android": {
     "package": "dev.deskauren.companion",
-    "version": "0.7.15",
-    "version_code": 28,
+    "version": "0.7.16",
+    "version_code": 29,
     "min_sdk": 26,
-    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.22-app-0.7.15/Auren-0.7.15.apk",
-    "size": 238176,
-    "sha256": "8d1d8ca04a8c578ad9d4be25061bc1cfc280ba5d23838243d0849c3c94720f37"
+    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.24-app-0.7.16/Auren-0.7.16.apk",
+    "size": 242272,
+    "sha256": "7a2ba275a05f0860a8556ca9b4e87d473bc0d030e209bf3d66d2530858e6e49a"
   },
   "firmware": {
     "board": "esp32c3",
-    "version": "3.9.22",
+    "version": "3.9.24",
     "min_protocol": 1,
     "min_app_code": 26,
-    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.22-app-0.7.15/Auren-3.9.22.bin",
-    "size": 1893856,
-    "sha256": "bd5e9a63b1d32594ab82265cdc031d00174a79b5c48e71a2cd1e597024868173",
-    "notes": "Daily alarm in Focus on the web portal and Android 0.7.15. Choose a time, sound and vibration pattern. Tap Auren to dismiss. Sync the clock after power-up. Hardware testing pending. For existing Auren and Pro devices.",
+    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.24-app-0.7.16/Auren-3.9.24.bin",
+    "size": 1896528,
+    "sha256": "318ff23000d4d47c29fa861f93647c1247b6b425e54f0ec1cfc19c8b81c9f00b",
+    "notes": "Choose 12-hour time with AM/PM or 24-hour time in Settings on Auren, Android or the web portal. Optional Now playing shows Spotify and YouTube titles, animated bars, time and weather on Android. Includes tilt navigation and Dino touch changes. On-device validation pending.",
     "edition": "pro"
   },
   "edition": "pro"
