@@ -13,13 +13,13 @@
   },
   "firmware": {
     "board": "esp32c3",
-    "version": "3.9.26",
+    "version": "3.9.27",
     "min_protocol": 1,
     "min_app_code": 26,
-    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.26/Auren-3.9.26.bin",
-    "size": 1898048,
-    "sha256": "fb1e5d8415d57b85b2c8a80530b258fea44357d8a4efeb0861424be5faaf36d1",
-    "notes": "Tilt scrolling now recognizes a return stroke even when your grip settles at a different angle. Tilt forward for down, backward for up. Existing calibration and Android app remain unchanged. Tested with simulated gestures. Physical validation pending.",
+    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.27/Auren-3.9.27.bin",
+    "size": 1896960,
+    "sha256": "fe16424d9f1206519869c1de64f27ba0e3e94847b10356f849719ff9be3084e1",
+    "notes": "For handheld scrolling, open Settings > Calibrate grip. Capture your reading position, then tilt backward for down and capture again. Added recovery for stalled tilt and a Reverse option. Hold and release on Clock, Weather or Always-on to edit faces. Tap or tilt to browse, hold to save, double-tap to cancel. Compressed Wi-Fi setup page. Android app unchanged. Simulated gesture tests passed. Physical testing pending.",
     "edition": "pro"
   },
   "edition": "pro"
