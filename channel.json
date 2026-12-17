@@ -13,13 +13,13 @@
   },
   "firmware": {
     "board": "esp32c3",
-    "version": "3.9.25",
+    "version": "3.9.26",
     "min_protocol": 1,
     "min_app_code": 26,
-    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.25/Auren-3.9.25.bin",
-    "size": 1897472,
-    "sha256": "506c0318cdbb63c49c87d76d4b2d5fa0c3a1a24cacd7e4d6299c1e2475a3a6d5",
-    "notes": "Tilt to scroll works independently of Motion controls with calibrated hardware. Hold steady briefly, tilt, then center between steps. Browse menus, games, locations, face lists and long notifications. Tilt on Clock, Weather or Always-on to preview a face and hold to save. Adjust idle Focus in five-minute steps. Physical testing pending.",
+    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.26/Auren-3.9.26.bin",
+    "size": 1898048,
+    "sha256": "fb1e5d8415d57b85b2c8a80530b258fea44357d8a4efeb0861424be5faaf36d1",
+    "notes": "Tilt scrolling now recognizes a return stroke even when your grip settles at a different angle. Tilt forward for down, backward for up. Existing calibration and Android app remain unchanged. Tested with simulated gestures. Physical validation pending.",
     "edition": "pro"
   },
   "edition": "pro"
