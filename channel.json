@@ -13,13 +13,13 @@
   },
   "firmware": {
     "board": "esp32c3",
-    "version": "3.9.24",
+    "version": "3.9.25",
     "min_protocol": 1,
     "min_app_code": 26,
-    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.24-app-0.7.16/Auren-3.9.24.bin",
-    "size": 1896528,
-    "sha256": "318ff23000d4d47c29fa861f93647c1247b6b425e54f0ec1cfc19c8b81c9f00b",
-    "notes": "Choose 12-hour time with AM/PM or 24-hour time in Settings on Auren, Android or the web portal. Optional Now playing shows Spotify and YouTube titles, animated bars, time and weather on Android. Includes tilt navigation and Dino touch changes. On-device validation pending.",
+    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.25/Auren-3.9.25.bin",
+    "size": 1897472,
+    "sha256": "506c0318cdbb63c49c87d76d4b2d5fa0c3a1a24cacd7e4d6299c1e2475a3a6d5",
+    "notes": "Tilt to scroll works independently of Motion controls with calibrated hardware. Hold steady briefly, tilt, then center between steps. Browse menus, games, locations, face lists and long notifications. Tilt on Clock, Weather or Always-on to preview a face and hold to save. Adjust idle Focus in five-minute steps. Physical testing pending.",
     "edition": "pro"
   },
   "edition": "pro"
