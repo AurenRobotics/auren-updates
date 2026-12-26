@@ -4,22 +4,22 @@
   "channel": "preview",
   "android": {
     "package": "dev.deskauren.companion",
-    "version": "0.7.17",
-    "version_code": 30,
+    "version": "0.7.18",
+    "version_code": 31,
     "min_sdk": 26,
-    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-app-0.7.17/Auren-0.7.17.apk",
-    "size": 242272,
-    "sha256": "7f703641eb6dcf6a2356ab822aad4a5346d10dedda1bf64a51a615b7f1d5d56a"
+    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.29/Auren-0.7.18.apk",
+    "size": 266922,
+    "sha256": "ed3ef77e8520ab9cc436fd3406f12271942e7e69a690acff52a4656cc914d28a"
   },
   "firmware": {
     "board": "esp32c3",
-    "version": "3.9.28",
+    "version": "3.9.29",
     "min_protocol": 1,
-    "min_app_code": 26,
-    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.28/Auren-3.9.28.bin",
-    "size": 1897216,
-    "sha256": "94742b1ced876b05099fa14ccbcb22e58209697acc677868ed57788b5d6481e1",
-    "notes": "Motor and buzzer pins are driven low at startup. No startup vibration. The startup chime waits until initialization finishes. Reduced buzzer switching between notes. Normal haptics and alert melodies retained. Physical noise checks pending.",
+    "min_app_code": 31,
+    "url": "https://github.com/AurenRobotics/auren-updates/releases/download/auren-3.9.29/Auren-3.9.29.bin",
+    "size": 1902480,
+    "sha256": "a19d043a937d99c31c42070190008d72efe2fa4a739c8cfacd255d5ebc316557",
+    "notes": "30 Clock faces, 30 Always-on faces and 30 Weather faces. Includes eight seven-segment digital wristwatch layouts and seconds counters. Distinctive flip and analog designs retained. Existing Clock and AOD selections migrate once to the nearest retained layout. Update Android to 0.7.18 for the matching gallery. Native U8g2 rendering and signed APK checks passed. Real-device testing pending.",
     "edition": "pro"
   },
   "edition": "pro"
